@@ -1,0 +1,1 @@
+轻度认知障碍(mild cognitive impairment，MCI)是正常衰老过程与阿尔茨海默病(Alzheimer disease，AD)之间的过渡阶段
